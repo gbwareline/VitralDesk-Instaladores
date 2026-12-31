@@ -16,6 +16,7 @@
 - **Barra superior** com rede, som, bateria, relógio e ícones da bandeja
 - **Notch** com música, foco, tarefas e uma prateleira para arquivos
 - **Encaixe de janelas**, Visão geral, cantos ativos e troca de aplicativos com `Alt+Tab`
+- **Avisos dos compromissos** do calendário, antes e na hora
 - **Aviso de bateria acabando**, do notebook e de mouses e teclados sem fio da Logitech
 
 ## Painéis
@@ -23,6 +24,14 @@
 Processador, memória e placa de vídeo, central de controle e calendário com os seus compromissos.
 
 ![Painéis de sistema, controle e calendário](imagens/paineis.png)
+
+## Avisos de compromissos
+
+Um cartão aparece antes de cada compromisso e de novo quando ele começa. Dá para adiar, dispensar ou entrar direto em reuniões do Meet, Teams, Zoom e Webex. Você escolhe a antecedência, o som e o que fazer em tela cheia.
+
+![Aviso de compromisso](imagens/avisos.png)
+
+Funciona com a agenda do Windows e com o endereço iCal do Google Agenda ou do Outlook.
 
 ## Notch
 
