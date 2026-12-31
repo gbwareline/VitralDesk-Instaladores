@@ -59,7 +59,7 @@ Todos os programas em uma tela, com pastas e na ordem que você quiser.
 2. Abra o arquivo. Não é preciso ser administrador.
 3. Para atualizar, instale por cima: configurações e aplicativos fixados são mantidos.
 
-**Requisitos:** Windows 11 (64 bits) e [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).
+**Requisitos:** Windows 11 (64 bits). O programa usa o [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0): se faltar, o instalador baixa o oficial da Microsoft (cerca de 60 MB) e o Windows pede permissão de administrador só para essa parte.
 
 O instalador ainda não tem assinatura digital, então o Windows pode mostrar um aviso ao abri-lo. O código SHA-256 de cada arquivo está na página da versão.
 
