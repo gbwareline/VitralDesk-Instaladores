@@ -16,7 +16,7 @@
 - **Barra superior** com rede, som, bateria, relógio e ícones da bandeja
 - **Notch** com música, foco, tarefas e uma prateleira para arquivos
 - **Encaixe de janelas**, Visão geral, cantos ativos e troca de aplicativos com `Alt+Tab`
-- **Avisos dos compromissos** do calendário, antes e na hora
+- **Agenda** com várias contas, próximo compromisso na barra e avisos antes e na hora
 - **Aviso de bateria acabando**, do notebook e de mouses e teclados sem fio da Logitech
 
 ## Painéis
@@ -25,13 +25,15 @@ Processador, memória e placa de vídeo, central de controle e calendário com o
 
 ![Painéis de sistema, controle e calendário](imagens/paineis.png)
 
-## Avisos de compromissos
+## Agenda e avisos
 
-Um cartão aparece antes de cada compromisso e de novo quando ele começa. Dá para adiar, dispensar ou entrar direto em reuniões do Meet, Teams, Zoom e Webex. Você escolhe a antecedência, o som e o que fazer em tela cheia.
+Um cartão aparece antes de cada compromisso e de novo quando ele começa. Dá para adiar por 5, 15 ou 30 minutos, dispensar ou entrar direto em reuniões do Meet, Teams, Zoom e Webex. Você escolhe a antecedência, o som e o que fazer em tela cheia.
 
-![Aviso de compromisso](imagens/avisos.png)
+A barra superior mostra o próximo compromisso a partir de uma hora antes. Perto da hora, um clique entra na reunião.
 
-Funciona com a agenda do Windows e com o endereço iCal do Google Agenda ou do Outlook.
+![Próximo compromisso na barra e aviso](imagens/avisos.png)
+
+Funciona com a agenda do Windows e com até 8 endereços iCal, do Google Agenda ou do Outlook, cada um com nome e cor.
 
 ## Notch
 
